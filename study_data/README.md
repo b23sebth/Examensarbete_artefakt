@@ -5,10 +5,10 @@ The same JSON is used for both (seed of 1). The generated data uses normal distr
 privacy.resistFingerprinting is set to false in Firefox about:config to enable more precise timing measurements. The data appear to not be as exact as Chrome however, in which I did not find a similar setting.
 
 There's four different sets: 
--100 elements, 1x1000 runs
--500 elements, 1x1000 runs
--1000 elements, 2x500 runs
--1500 elements, 4x250 runs
+- 100 elements, 1x1000 runs
+- 500 elements, 1x1000 runs
+- 1000 elements, 2x500 runs
+- 1500 elements, 4x250 runs
 
 Set 100 and 500 is run 4 times, 2 times on Firefox (Gecko) comparing Rust/JS and 2 times on Chrome (V8) comparing Rust/JS.
 Set 1000 is run 8 times, 4 times on Firefox (Gecko) comparing Rust/JS and 4 times on Chrome (V8) comparing Rust/JS.
