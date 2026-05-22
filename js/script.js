@@ -66,6 +66,7 @@ if (submitBtn) {
       version = "javascript";
 
       addStatsData(run, numberOfElements, seed, startTime, endTime);
+      clearElements();
       run++;
     }
 

@@ -48,6 +48,7 @@
             const endTime = Temporal.Now.plainTimeISO();
 
             addStatsData(run, elementsToCreate, seed, startTime, endTime);
+            clearElements();
             run++;
           }
           createdElements = elementsToCreate;
