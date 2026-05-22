@@ -1,4 +1,4 @@
-# Study data
+# This data is no longer used for analysis and is only kept for archival purposes.
 This is the data generated for the final study. Settings used detailed below:
 
 The same JSON is used for both (seed of 1). The generated data uses normal distribution and is created via ContextFreeGrammar.
